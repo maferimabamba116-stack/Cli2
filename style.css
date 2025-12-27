@@ -1,0 +1,72 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  font-family: "Georgia", serif;
+  background: linear-gradient(135deg, #d35959, #d66767);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* 💌 CARTE PRINCIPALE */
+.card {
+  max-width: 720px;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(6px);
+  border-radius: 22px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+  overflow: hidden;
+  color: #ffffff;
+  text-align: center;
+}
+
+/* 🖼️ IMAGE VISIBLE */
+.card img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: contain; /* IMPORTANT : image entière visible */
+}
+
+/* ✍️ CONTENU TEXTE */
+.card-content {
+  padding: 30px;
+}
+
+.card-content p {
+  font-size: 1.15em;
+  line-height: 1.8;
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.8);
+}
+
+/* ❤️ SIGNATURE */
+.signature {
+  margin-top: 25px;
+  font-style: italic;
+  font-weight: bold;
+  font-size: 1em;
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.8);
+}
+
+/* 📱 MOBILE */
+@media (max-width: 600px) {
+  .card-content {
+    padding: 20px;
+  }
+
+  .card-content p {
+    font-size: 1.05em;
+    line-height: 1.6;
+  }
+
+  .signature {
+    font-size: 0.95em;
+  }
+}
